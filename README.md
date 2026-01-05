@@ -10,5 +10,5 @@ Based on user input, the program will compute one of the following:
 
 This project was completed in VSCode SOCS and uploaded to GitHub.
 
-December 12th, 2025
-Evan Leonard
+- December 12th, 2025
+- Evan Leonard
